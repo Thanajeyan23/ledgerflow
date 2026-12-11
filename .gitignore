@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases, backups, and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.tmp_*.xlsx
+*_backup_*.xlsx
+
+# Build & staging artifacts (never commit binaries or installers)
+staging/
+installer/Output/
+
+# Sensitive client fixtures (preserve synthetic fixtures only)
+tests/fixtures/*.pdf
+!tests/fixtures/README.md
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
